@@ -1,0 +1,13 @@
+[project]
+name = "reading-list-test-project"
+version = "1.0.0"
+description = "Python TDD and BDD test project for Läslistan exam assignment"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["src"]
